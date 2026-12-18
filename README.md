@@ -1,5 +1,12 @@
 # Modelado dinámico de degradación de motores turbofan mediante NODEs y UDEs
 
+**English summary:** Academic research on early turbofan engine failure detection using NASA's C-MAPSS simulated sensor trajectories. We compare discrete-time survival models based on Neural Ordinary Differential Equations and Universal Differential Equations against a logistic regression baseline. On the 12 held-out engine trajectories reported in the paper, the exact-target UDE detected 83.33% of failures compared with 16.67% for logistic regression; the UDE's detection-cycle RMSE was 8.34 cycles. See the [full report](Motores_Informe.pdf), [research poster](Poster_Motores.pdf) and [implementation](mi_entorno/degradacionPrueba.ipynb).
+
+![Comparison of predicted failure trajectories](mi_entorno/comparacion_modelos_motor_6.png)
+
+The original collaborative repository is [SoutoSebastian/TP-DegradacionDeMotores](https://github.com/SoutoSebastian/TP-DegradacionDeMotores). Both project authors are credited below.
+
+
 Proyecto desarrollado para la materia **Datos, Ecuaciones Diferenciales e Inteligencia Artificial** de la Facultad de Ciencias Exactas y Naturales de la Universidad de Buenos Aires.
 
 ## Descripción
